@@ -1,0 +1,3 @@
+3bad197c1a85076e8fbf8f50df9ec60b9b28b78f6789ec24b0ade5031f290947  Yohaku-RC5-Upgrade.zip
+c643c64bae0a62e2d39601ca76f5f8993a90d421357b9c5d72fd74bdb2060baa  koreader/plugins/yohaku_rc1.koplugin/main.lua
+79d33560ece0cb110b753237697e31a7a5815f304d8963abe6fd889ad61a1cb7  升级与回退.md
